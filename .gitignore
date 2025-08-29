@@ -1,0 +1,10 @@
+# .gitignore for Python and PyInstaller
+__pycache__/
+build/
+dist/
+*.spec
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
